@@ -31,4 +31,4 @@ zk-IoT (provisional patent)
 12 peer-reviewed papers and 340 citations on [Google Scholar](https://scholar.google.com/citations?user=ifo_BCIAAAAJ) (November 2026).
 I teach cloud computing and agentic AI at Cal State San Marcos, and zero-knowledge proof programming and MLOps on [YouTube](https://www.youtube.com/@TheArchitectTraining/playlists).
 
-[LinkedIn](https://www.linkedin.com/in/rramezan/) · [Google Scholar](https://scholar.google.com/citations?user=ifo_BCIAAAAJ) · [YouTube](https://www.youtube.com/@TheArchitectTraining/playlists)
+[Website](https://thearchitect2000.github.io/) · [LinkedIn](https://www.linkedin.com/in/rramezan/) · [Google Scholar](https://scholar.google.com/citations?user=ifo_BCIAAAAJ) · [YouTube](https://www.youtube.com/@TheArchitectTraining/playlists)
