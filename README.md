@@ -1,0 +1,34 @@
+# Reza Ramezan
+
+I build secure AI agents and IoT systems, and I lead the research and engineering teams that build them.
+
+I'm Head of AI Engineering at [Fides Innova](https://github.com/FidesInnova), where I coded the agent layer of a production agentic AI platform on AWS. Before that I was a research team lead at Huawei Canada and research and education lead at the Cardano Foundation. Ph.D., UBC.
+
+### What I work on
+- **Agentic AI in production:** LangGraph workflows, MCP tools, RAG, evaluation gates and model routing on AWS
+- **Zero-knowledge proofs for agents and devices:** proving what a program or an agent did, without revealing the data
+- **Security architecture:** identity, access control and audit for systems that act on their own
+
+### Selected work
+| Repository | What it is | Status |
+|---|---|---|
+| [zk-a2a](https://github.com/TheArchitect2000/zk-a2a) | Zero-knowledge authorization profile for Google's Agent2Agent protocol | Draft specification, paper under review |
+| [zk-IoT-Verifiable-Computing](https://github.com/TheArchitect2000/zk-IoT-Verifiable-Computing) | Proofs that a committed program produced a device's output, on ARM and RISC-V | In production with an energy-sector client |
+| [zkDatabase](https://github.com/TheArchitect2000/zkDatabase) | Receipts for writes and proofs for reads in a database | Deployed at PlayFi |
+| [Agentic-AI-Programming](https://github.com/TheArchitect2000/Agentic-AI-Programming) | Five lectures with code, from one agent to a team of agents on AWS | Course, Cal State San Marcos |
+| [ai-agent-on-aws](https://github.com/TheArchitect2000/ai-agent-on-aws) | An AI agent on AWS, built by hand and on Amazon Bedrock | Course demo |
+| [SageMaker-BiomedBERT-FineTune](https://github.com/TheArchitect2000/SageMaker-BiomedBERT-FineTune) | Fine-tune BiomedBERT on Amazon SageMaker AI and serve it from an endpoint | Tutorial with [video](https://www.youtube.com/watch?v=1a6KjvqMS8Y) |
+
+The production agent platform's code belongs to the client and isn't public.
+
+### Patents
+[KnowMe, US11902110B2](https://patents.google.com/patent/US11902110B2) (reinforcement learning anomaly detection for data-centre networks) ·
+[OTI, US12581446B2](https://patents.google.com/patent/US12581446B2) (one-time identifiers for 5G privacy) ·
+[EAP-ZKP, US20240171402A1](https://patents.google.com/patent/US20240171402A1) (zero-knowledge authentication at the 5G edge) ·
+zk-IoT (provisional patent)
+
+### Research and teaching
+12 peer-reviewed papers and 340 citations on [Google Scholar](https://scholar.google.com/citations?user=ifo_BCIAAAAJ) (November 2026).
+I teach cloud computing and agentic AI at Cal State San Marcos, and zero-knowledge proof programming and MLOps on [YouTube](https://www.youtube.com/@TheArchitectTraining/playlists).
+
+[LinkedIn](https://www.linkedin.com/in/rramezan/) · [Google Scholar](https://scholar.google.com/citations?user=ifo_BCIAAAAJ) · [YouTube](https://www.youtube.com/@TheArchitectTraining/playlists)
