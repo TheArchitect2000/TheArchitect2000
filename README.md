@@ -21,6 +21,9 @@ I'm Head of AI Engineering at [Fides Innova](https://github.com/FidesInnova), wh
 
 The production agent platform's code belongs to the client and isn't public.
 
+### Network and data-centre security
+Before my AI work, I designed and ran network security and firewalls for BC Hydro, Best Buy, Great Canadian Gaming, UBC MedIT, the TELUS KIDC data centre and Huawei DCN, working with Cisco ASA, Palo Alto (with Panorama) and Check Point firewalls.
+
 ### Patents
 [KnowMe, US11902110B2](https://patents.google.com/patent/US11902110B2) (reinforcement learning anomaly detection for data-centre networks) ·
 [OTI, US12581446B2](https://patents.google.com/patent/US12581446B2) (one-time identifiers for 5G privacy) ·
